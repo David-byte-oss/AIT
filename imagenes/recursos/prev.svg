@@ -1,0 +1,14 @@
+<svg version="1.2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 107 103" width="107" height="103">
+	<title>next</title>
+	<style>
+		.s0 { fill: #96c93d } 
+		.s1 { fill: none;stroke: #ffffff;stroke-linecap: round;stroke-width: 6 } 
+	</style>
+	<g>
+		<path fill-rule="evenodd" class="s0" d="m55.5 88h-4c-20.2 0-36.5-16.3-36.5-36.5 0-20.2 16.3-36.5 36.5-36.5h4c20.2 0 36.5 16.3 36.5 36.5 0 20.2-16.3 36.5-36.5 36.5z"/>
+	</g>
+	<g>
+		<path class="s1" d="m60 67l-15.5-15.4"/>
+		<path class="s1" d="m60 36.2l-15.4 15.4"/>
+	</g>
+</svg>

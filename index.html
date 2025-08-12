@@ -1,0 +1,1262 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-47M7LZS0SR"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-47M7LZS0SR');
+</script>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-763092593"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'AW-763092593');
+</script>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-47M7LZS0SR"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-47M7LZS0SR');
+</script>
+  <!-- Google tag (gtag.js) -->
+
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Impulsa tu empresa con soluciones de Staffing TI, Headhunting y Desarrollo Tecnológico a la medida. Más de 15 años conectando talento y estrategia.">
+     <meta name="keywords" content="">
+  <!-- CSS -->
+  <link rel="stylesheet" href="css/swiper-bundle.min.css"/>
+  <link rel="stylesheet" href="css/style.css">
+  <link href="css/bootstrap.min.css"  rel="stylesheet">
+  <link href="css/carousel3d.css"  rel="stylesheet">
+  <link href="css/flipcard.css"  rel="stylesheet">
+
+  <!-- CSS -->
+  <!-- js -->
+  <script src="js/jquery-3.5.1.min.js" defer></script>
+  <script src="js/swiper-bundle.min.js" defer></script>
+  <script src="js/popper.min.js" defer ></script>
+  <script src="js/bootstrap.bundle.min.js" defer></script>
+  <script src="js/all.js"  data-auto-a11y="true" defer></script>
+  <!-- JS -->
+  <!-- GSAP -->
+  <script src="js/ScrollMagic.js" ></script>
+  <script src="js/animation.gsap.min.js"  ></script>
+  <script src="js/gsap.js"   ></script>
+  <script src="js/debug.addIndicators.min.js"></script>
+  <script src="js/ScrollTrigger.min.js" ></script>
+  <!-- GSAP -->
+   <!-- CHATBOT -->
+  <script>window.$zoho=window.$zoho || {};$zoho.salesiq=$zoho.salesiq||{ready:function(){}}</script><script id="zsiqscript" src="https://salesiq.zohopublic.com/widget?wc=siqf7d59e4c03be6ca7d81c2a23c443bffb" defer></script>
+ 
+  <!-- CHATBOT -->
+  <link rel="shortcut icon" href="imagenes/nav/favicon.ico">
+<link rel="icon" type="image/png" href="imagenes/nav/favicon.ico">
+	<title>Soluciones en Talento TI, Staffing y Tecnología | AIT México</title>
+	<script type="importmap">
+    {
+      "imports": {
+        "three": "https://unpkg.com/three@0.160.1/build/three.module.js",
+        "three/examples/jsm/controls/OrbitControls.js": "https://unpkg.com/three@0.160.1/examples/jsm/controls/OrbitControls.js",
+        "three/examples/jsm/loaders/GLTFLoader.js": "https://unpkg.com/three@0.160.1/examples/jsm/loaders/GLTFLoader.js",
+        "three/examples/jsm/loaders/RGBELoader.js": "https://unpkg.com/three@0.160.1/examples/jsm/loaders/RGBELoader.js"
+      }
+    }
+  </script>
+</head>
+<style>
+body {
+	margin: 0;
+  overflow-x:hidden;
+  /* background-color: var(--azul-claro) !important; */
+  /* background-image: url('imagenes/index/back.png');
+  background-repeat: no-repeat;
+  background-size: contain;
+  background-position: center; */
+}
+canvas {
+	display: block;
+  position: fixed;
+  top: 0;
+  z-index: -1;
+  overflow: hidden;
+ 
+}
+#navegador{
+  z-index: 5;
+}
+#home_page{
+  color: var(--azul-ait) !important;
+}
+.seccion{
+  height: 80vh;
+  align-content: center;
+  align-content: -webkit-center;
+  overflow: hidden;
+  
+}
+.modal-backdrop {
+  z-index: unset !important;
+}
+/* .div_blur{
+  background-color: rgba(4, 43, 65, 0.5);
+  backdrop-filter: blur(10px);
+  width: 19%;
+  padding: 2% 0;
+  height: auto;
+  margin: 0 2%;
+  text-align: center;
+  align-content: center;
+  justify-content: center;
+  border-radius: 35px;
+} */
+.mas{
+  width: 50px;
+  aspect-ratio: 1/1;
+  object-fit: contain;
+}
+.div_titulo{
+  height: 60px;
+}
+ #div_titulo{
+    height: 90vh;
+  }
+.img_ssoluciones{
+  width: 150px;
+  aspect-ratio: 1/1;
+}
+.div_azul{
+  background-color: rgba(6, 39, 66, 0.7);
+  border-radius: 35px;
+  padding: 3rem;
+  ul{
+    padding-left: 1rem;
+  }
+  ul ,li{
+    color: #ffffff;
+    margin: 10% 0;
+  }
+  ul li::marker {
+    color: white;
+  }
+}
+.div_verde{
+  background-color:rgba(150, 201, 61, 0.6);
+  border-radius: 35px;
+  padding: 3rem;
+  position: relative;
+  ul li {
+    font-size: 18px;
+    margin: 10px 0;
+
+  }
+}
+/* SWIPER CUADRADO PEQUEÑO */
+.mySwiper_cuadrado{
+    height: 60%;
+    .swiper{
+        width: 100%;
+        height: 100%;
+    }
+    .swiper-slide {
+        text-align: justify;
+        font-size: 1rem;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    .swiper-pagination {
+      bottom: 25% !important;
+    }
+    .swiper-pagination-bullet{
+        background: var(--verde-ait);
+        width: 10px;
+        height: 10px;
+        opacity: 0.5;
+    }
+    .swiper-pagination-bullet-active {
+        background-color: var(--verde-ait);
+        width: 13px;
+        height: 13px;
+        opacity: 1;
+    }
+    h5{
+      margin-top: 9%;
+    }
+    p, h5{
+      color:#ffffff !important;
+    }
+    .row{
+      width: 100%;
+    }
+}
+/* SWIPER CUADRADO PEQUEÑO */
+.numero{
+    font-size: 5.2rem;
+    font-family: ruda-bold;
+    font-weight: bold;
+    color: #ffffff;
+}
+.seccion{
+  ul ,li{
+    color: #ffffff;
+    font-size: 18px;
+    margin: 5px;
+  }
+  ul li::marker {
+    color: white;
+    width: 5px;
+    aspect-ratio: 1/1;  
+  }
+}
+.img_cer{
+  width: 100%;
+  height: 50px;
+  aspect-ratio: 1/1;
+  margin: 15px 5px 0 0;
+  object-fit: contain;
+}
+.back{
+  position: fixed;
+  width: 100%;
+  height: auto;
+}
+#trigger1{
+  height: 80vh;
+  position: relative;
+  .div_flip{
+    position: absolute;
+    top: 20%
+  }
+  .boton_verde{
+    background-color: var(--verde-claro) !important;
+  }
+}
+#trigger6 , #trigger5{
+  height: 70vh;
+}
+.contenido_trigger5{
+  position:relative;
+}
+.titulos_banner{
+  opacity: 0;
+  margin-top: 37%;
+}
+.img_vacantes{
+    position: absolute;
+    width: 30%;
+    object-fit: contain;
+    right: 0;
+    bottom: 0;
+}
+.div_personas{
+  position: absolute;
+  bottom: 0;
+  right: 2%;
+}
+.img_personas{
+  width: 85%;
+}
+.img_persona{
+  width: 70%;
+}
+.center_movil{
+  padding: 0 5%;
+  text-align: left;
+  text-align: -webkit-left;
+}
+.div_iniciativas{
+  position: absolute; 
+  top: 50%;
+}
+@media (width <= 999px) {
+  .seccion{
+    height: 180vh;
+  }
+  #div_titulo{
+    height: 100vh;
+  }
+  .img_vacantes{
+    position: unset;
+  }
+  .mySwiper_cuadrado{
+    /* height: 100%; */
+    .numero{
+      margin: 0;
+    }
+    .center_movil{
+      align-content: center;
+    }
+  }
+  .div_personas{
+    position: unset;
+  }
+}
+@media (width <= 768px) {
+  
+}
+@media (width <= 600px) {
+  .back{
+    height: 60vh;
+  }
+  #div_titulo{
+    height: 75vh;
+  }
+  .seccion{
+    align-content:flex-start;
+    height: fit-content;
+  }
+  #trigger1{
+    height: 110vh;
+  }
+  #trigger2{
+    height: fit-content;
+  }
+  #trigger3{
+    height: fit-content;
+  }
+  #trigegr4{
+    height: fit-content;
+  }
+  #trigger5{
+    height: fit-content;
+  }
+  #trigger6{
+    height: fit-content;
+  }
+  .titulos_banner{
+    font-size: 2rem !important;
+    margin-top: 40%;
+  }
+  .flip-card.flipped .flip-card-inner {
+    transform: rotateY(180deg);
+  }
+  #trigger1{
+    .img_ssoluciones{
+      width: 100px;
+    }
+    .flip-card{
+      width: 43%;
+    }
+    .flip-card-inner {
+      height: 270px;
+    }
+    .flip-card-front, .flip-card-back{
+      height: 270px;
+      .div_titulo{
+        height: 30px;
+      }
+      h3, h4{
+        font-size: 1rem;
+      }
+      p{
+        font-size: 12px;
+      }
+      .texto{
+        height: fit-content;
+      }
+      .boton_verde{
+        position: absolute;
+        bottom: 10%;
+        width: auto;
+        left: 14%;
+      }
+    }
+    .flip-card .flip-card-inner {
+          /* transform: rotateY(180deg); */
+          margin: 5% 0;
+  }
+
+  }
+  #trigger2{
+    padding: 20px;
+    .img_vacantes{
+      width: 100%;
+      position: relative;
+      margin-bottom: -10%;
+    }
+  }
+  #trigger3{
+    padding: 20px;
+    .img_cer{
+      width: 50px;
+      margin: 0;
+      aspect-ratio: 1/1;
+      object-fit: contain;
+    }
+  }
+  #trigger4{
+    padding: 20px;
+    .img_personas{
+      width: 100%;
+      position: relative;
+      right: -2%;
+    }
+    /* .div_iniciativas{
+      left: 15%;
+    } */
+  }
+  #trigger5{
+    height: 70vh;
+    align-content: baseline;
+  }
+  .contenido_trigger5{
+    margin-top: 15%;
+  }
+  #trigger6{
+    padding: 20px;
+  }
+  .div_azul{
+    padding: 2rem;
+    .boton_verde{
+      width: 100%;
+    }
+  }
+  .div_personas{
+    position: relative;
+        width: 300px;
+        /* left: 0; */
+        left: -8%;
+        margin-bottom: -10%;
+        .boton_verde{
+          width: auto;
+        }
+  }
+  .img_persona{
+    width: 380px;
+    position: relative;
+    right: -7%;
+  }
+  
+
+
+}
+@media (width <= 500px) {
+  
+}
+@media (height <= 600px) {
+  #trigger1{
+    height: 90vh;
+  }
+}
+
+</style>
+<body>
+    <div class="container-fluid px-3" id="navegador"></div>
+    <div class="row g-0 justify-content-center back">
+      <img src="imagenes/index/back.webp" class="img-fluid" alt="">
+    </div>
+    <div class="container-fluid g-0 " style="position: relative;">
+        
+      <div class="row g-0 seccion justify-content-center" style="text-align: center;" id="div_titulo" >
+        <div class="col-lg-10">
+          <div class="row g-0 justify-content-center">
+              <div class="col-lg-9">
+                  <h1 class="titulos_banner " style="font-size: 3.5rem ;">Simplificamos lo complejo, potenciamos lo estratégico</h1>
+              </div>
+          </div>
+
+        </div>
+       
+      </div>
+
+      <div class="row g-0 seccion justify-content-center" id="trigger1">
+        <div class="col-lg-10 div_flip">
+          <div class="row g-0 mb-3 justify-content-center"  style="text-align: center;">
+                <div class="col-lg-10">
+                    <h1 style="color: #ffffff;">Nuestras soluciones </h1>
+                </div>
+          </div>
+          <div class="row g-0 justify-content-center">
+              <div class="col-12 col-sm-6 col-lg-3 flip-card ">
+                <div class="flip-card-inner">
+                  <div class="flip-card-front">
+                    <div class="row g-0">
+                        <div class="col-lg-12 div_titulo">
+                          <h4 class="texto_verde">Staffing Tecnológico</h4>
+                        </div>
+                        <div class="col-lg-12 my-4 texto">
+                            <img src="imagenes/index/staffing.svg" class=" img_ssoluciones" alt="">
+                        </div>  
+                        <div class="col-lg-12 ">
+                          <img src="imagenes/index/mas.svg" class="img-fluid mas" alt="">
+                        </div>
+                    </div>
+                  </div>
+                  <div class="flip-card-back">
+                    <div class="row g-0">
+                        <div class="col-lg-12 div_titulo">
+                          <h3 >Staffing Tecnológico</h4>
+                        </div>
+                        <div class="col-lg-12 my-4 texto">
+                            <p>Proveemos talento TI especializado para tus proyectos, 
+                              garantizando soluciones rápidas y ajustadas a tus necesidades.</p>
+                        </div>  
+                        <div class="col-lg-12 ">
+                          <div class="col-lg-auto">
+                            <button type="button" class="btn boton_verde" onclick="window.location.href='Staffing-ti.html'">Saber más</button>
+                          </div>
+                        </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+
+              <div class="col-12 col-sm-6 col-lg-3 flip-card">
+                <div class="flip-card-inner">
+                  <div class="flip-card-front">
+                    <div class="row g-0">
+                        <div class="col-lg-12 div_titulo">
+                          <h3 class="texto_verde">Headhunting TI</h3>
+                        </div>
+                        <div class="col-lg-12 my-4 texto">
+                            <img src="imagenes/index/headhunting.svg" class=" img_ssoluciones" alt="">
+                        </div>  
+                        <div class="col-lg-12 ">
+                          <img src="imagenes/index/mas.svg" class="img-fluid mas" alt="">
+                        </div>
+                    </div>
+                  </div>
+                  <div class="flip-card-back">
+                    <div class="row g-0">
+                        <div class="col-lg-12 div_titulo">
+                          <h3 >Headhunting TI</h4>
+                        </div>
+                        <div class="col-lg-12 my-4 texto">
+                            <p>Conecta con el mejor talento TI para garantizar el éxito de tus proyectos.</p>
+                        </div>  
+                        <div class="col-lg-12 ">
+                          <div class="col-lg-auto">
+                            <button type="button" class="btn boton_verde" onclick="window.location.href='headhunting-ti.html'">Saber más</button>
+                          </div>
+                        </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+
+              <div class="col-12 col-sm-6 col-lg-3 flip-card">
+                <div class="flip-card-inner">
+                  <div class="flip-card-front">
+                    <div class="row g-0">
+                        <div class="col-lg-12 div_titulo">
+                          <h3 class="texto_verde">Gestión Tech</h3>
+                        </div>
+                        <div class="col-lg-12 my-4 texto">
+                            <img src="imagenes/index/gestion.svg" class=" img_ssoluciones" alt="">
+                        </div>  
+                        <div class="col-lg-12 ">
+                          <img src="imagenes/index/mas.svg" class="img-fluid mas" alt="">
+                        </div>
+                    </div>
+                  </div>
+                  <div class="flip-card-back">
+                    <div class="row g-0">
+                        <div class="col-lg-12 div_titulo">
+                          <h4 >Gestión Tech</h4>
+                        </div>
+                        <div class="col-lg-12 my-4 texto">
+                            <p>Optimiza tu infraestructura tecnológica con un rendimiento continuo y eficiente.</p>
+                        </div>  
+                        <div class="col-lg-12 ">
+                          <div class="col-lg-auto">
+                            <button type="button" class="btn boton_verde" onclick="window.location.href='gestion-tech.html'">Saber más</button>
+                          </div>
+                        </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="col-12 col-sm-6 col-lg-3  flip-card">
+                <div class="flip-card-inner">
+                  <div class="flip-card-front">
+                    <div class="row g-0">
+                        <div class="col-lg-12 div_titulo">
+                          <h4 class="texto_verde">Soluciones Digitales</h4>
+                        </div>
+                        <div class="col-lg-12 my-4 texto">
+                            <img src="imagenes/index/soluciones.svg" class=" img_ssoluciones" alt="">
+                        </div>  
+                        <div class="col-lg-12 ">
+                          <img src="imagenes/index/mas.svg" class="img-fluid mas" alt="">
+                        </div>
+                    </div>
+                  </div>
+                  <div class="flip-card-back">
+                    <div class="row g-0">
+                        <div class="col-lg-12 div_titulo">
+                          <h4 >Soluciones Digitales</h4>
+                        </div>
+                        <div class="col-lg-12 my-4 texto">
+                            <p>Transformamos tus ideas en software a la medida, robusto y eficaz.</p>
+                        </div>  
+                        <div class="col-lg-12 ">
+                          <div class="col-lg-auto">
+                            <button type="button" class="btn boton_verde" onclick="window.location.href='soluciones-digitales.html'">Saber más</button>
+                          </div>
+                        </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+
+          </div>
+        </div>
+
+      </div>
+
+
+      <div class="row g-0 seccion justify-content-center "  id="trigger2">
+        <div class="col-lg-10 ">
+          <div class="row g-0 justify-content-center  div_azul "  style="position: relative;padding: 2rem">
+            <div class="col-lg-5" >
+                <div class="row g-0 ">
+                    <div class="col-lg-8">
+                        <h2 style="color: #ffffff;">¿Por qué formar parte de AIT?</h2>
+                    </div>
+                    <div class="col-lg-12">
+                        <div class="row g-0">
+                          <div class="col-lg-12">
+                            <ul>
+                              <li>Crecimiento profesional</li>
+                              <li>Flexibilidad laboral</li>
+                              <li>Proyectos innovadores</li>
+                              <li>Soporte y bienestar</li>
+                              <li> Reconocimientos y cultura inclusiva</li>
+                              <li>Prestaciones superiores a las de ley</li>
+                              <li>Empresa con registro REPSE</li>
+                            </ul>
+                              
+                          </div>
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+          <!-- <div class="col-lg-1"></div> -->
+          <div class="col-lg-7 mt-5 mt-lg-0" >
+            <div class="row g-0 ">
+                <div class="col-lg-6">
+                  <h2 style="color: #ffffff;">Tu próximo empleo en 4 sencillos pasos</h2>
+                </div>
+            </div>
+            <div class="row g-0 mt-3">
+              <div class="col-lg-6" style="text-align:center;">
+                    <!-- Swiper -->
+                  <div class="swiper mySwiper_cuadrado">
+                                  <div class="swiper-wrapper">
+                                  <div class="swiper-slide">
+                                      <div class="row g-0 justify-content-center mb-5">
+                                          <div class="col-2 col-lg-2">
+                                              <p class="numero">1</p>
+                                          </div>
+                                          <div class="col-10 col-lg-10 mt-0 mt-lg-4 center_movil">
+                                              <h5 style="color: var(--azul-ait);">Encuentra tu vacante</h5>
+                                              <!-- <p>Explora nuestras oportunidades y elige la que mejor se adapta a tu perfil.</p> -->
+                                          </div>
+                                      </div>
+                                  </div>
+                                  <div class="swiper-slide">
+                                      <div class="row g-0 justify-content-center mb-5">
+                                          <div class="col-2 col-lg-2">
+                                              <p class="numero">2</p>
+                                          </div>
+                                          <div class="col-10 col-lg-10 mt-0 mt-lg-4 center_movil">
+                                              <h5 style="color: var(--azul-ait);">Envía tu CV <span style="visibility: hidden;"> para tu vacante</span> </h5>
+                                              <!-- <p>Explora nuestras oportunidades y elige la que mejor se adapta a tu perfil.</p> -->
+                                          </div>
+                                      </div>
+                                  </div>
+                                  <div class="swiper-slide">
+                                      <div class="row g-0 justify-content-center mb-5">
+                                          <div class="col-2 col-md-2 col-lg-2">
+                                              <p class="numero">3</p>
+                                          </div>
+                                          <div class="col-10 col-md-10 col-lg-10 mt-0 mt-lg-4 center_movil">
+                                              <h5 style="color: var(--azul-ait);">Validación de perfil</h5>
+                                              <!-- <p>Nuestro equipo revisará tu información y te contactará si cumples con los requisitos.</p> -->
+                                          </div>
+                                      </div>
+                                  </div>
+                                  <div class="swiper-slide">
+                                      <div class="row g-0 justify-content-center mb-5">
+                                          <div class="col-2 col-md-2 col-lg-2">
+                                              <p class="numero">4</p>
+                                          </div>
+                                          <div class="col-10 col-md-10  col-lg-10 mt-0 mt-lg-4 center_movil">
+                                              <h5 style="color: var(--azul-ait);">Proceso de entrevista</h5>
+                                              <!-- <p style="line-height: 1;">Participa en entrevistas técnicas y personales para evaluar tu ajuste con la vacante y la cultura de AIT y sus socios comerciales.</p> -->
+                                          </div>
+                                      </div>
+                                  </div>
+
+
+
+                                  </div>
+                                  <div class="swiper-pagination"></div>
+                  </div>
+                  <!-- SWIPER -->
+                   <div class="row g-0 justify-content-center">
+                    <div class="col-lg-auto">
+                      <a href="carreras-ti.php#postulate">
+                        <button type="button" class="btn boton_verde" style="background-color: var(--verde-claro) !important;">Postúlate ahora</button> 
+                      </a>
+
+                    </div>
+                  </div>
+              </div>
+              <div class="col-lg-4" style="text-align: center;">
+                <img src="imagenes/index/cuatropasos.webp" class="img-fluid img_vacantes" alt="">
+              </div>
+                
+                
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+
+
+
+
+
+      <div class="row g-0 seccion justify-content-center " id="trigger3">
+        <div class="col-lg-10 ">
+          <div class="row g-0 div_azul justify-content-center">
+              <div class="col-lg-6" >
+                <div class="row g-0 ">
+                    <div class="col-lg-8">
+                        <h2 style="color: #ffffff;">Impulsa tu negocio con AIT</h2>
+                    </div>
+                    <div class="col-lg-11 my-4">
+                       <p style="font-size: 18px;">Con más de 15 años de experiencia, en AIT transformamos retos en resultados mediante 
+                        soluciones integrales diseñadas a la medida de tus necesidades.</p>
+                    </div>
+                    <div class="row g-0 mt-lg-5 center_boton_movil">
+                      <div class="col-lg-auto">
+                        <a href="nosotros.html">
+                          <button type="button" class="btn boton_verde" style="background-color: var(--verde-claro) !important;">Descubre más sobre nosotros</button>
+                        </a>
+                      </div>
+                    </div>
+                </div>
+            </div>
+            <!-- <div class="col-lg-1"></div> -->
+            <div class="col-lg-6 mt-5 mt-md-0 mt-lg-0">
+            <div class="row g-0 ">
+                <div class="col-lg-10">
+                  <h2 style="color: #ffffff;">Beneficios</h2>
+                </div>
+                <div class="row g-0 my-4 mb-lg-0 mt-lg-5">
+                  <ul>
+                    <li>Acceso al mejor talento y tecnología de vanguardia.</li>
+                    <li>Optimización de recursos y reducción de costos.</li>
+                    <li>Innovación constante y soporte especializado.</li>
+                    <li>Trayectoria sólida enfocada en resultados tangibles.</li>
+                  </ul>
+                </div>
+                
+                <div class="row g-0  mt-lg-5">
+                    <div class="col-3 col-md-3 col-lg-3">
+                        <img src="imagenes/nosotros/cer5.svg" class="img_cer" alt="">
+                    </div>
+                    <div class="col-3 col-md-3 col-lg-3">
+                        <img src="imagenes/nosotros/cer2.svg" class="img_cer" alt="">
+                    </div>
+                    <div class="col-3 col-md-3 col-lg-3">
+                        <img src="imagenes/nosotros/cer7.svg" class="img_cer" alt="">
+                    </div>
+                    <div class="col-3 col-md-3 col-lg-3">
+                        <img src="imagenes/nosotros/cer1.svg" class="img_cer" alt="">
+                    </div>
+                   
+                </div>
+                <div class="row g-0">
+                      
+                </div>
+                  
+                   
+                  
+            </div>
+          </div>
+        </div>
+
+
+      </div>
+
+      </div>
+
+
+
+
+      <div class="row g-0 my-0 my-lg-5 seccion justify-content-center" id="trigger4">
+        <div class="col-lg-10 div_azul" style="position: relative;" >
+          
+           <div class="row g-0">
+                        <h2 style="color: #ffffff;">AIT Social</h2>
+            </div>
+            <div class="row g-0">
+              <div class="col-lg-5">
+                  <p class="mt-5">Nuestra responsabilidad social es un compromiso fundamental que guía  
+                    nuestras acciones hacia un México más justo y sostenible.</p>
+                  <p >Como empresa socialmente responsable, hemos formalizado diversas iniciativas 
+                      mediante nuestra adhesión al Pacto Mundial de la ONU, promoviendo una cultura
+                      de gestión responsable y sustentable.</p>
+                  <p>En AIT, creemos que el éxito empresarial va de la mano con la contribución
+                        activa al bienestar de nuestra comunidad.</p>
+              </div>
+              <!-- <div class="col-lg-1"></div> -->
+              <div class="col-lg-5 mt-5" >
+
+                
+                  
+                    
+              </div>
+            </div>
+            <div class="row g-0 justify-content-center div_personas" >
+              <div class="row g-0 justify-content-center " style="position: relative;">
+                 <img src="imagenes/index/personas1.webp" class="img-fluid img_personas"  alt="">
+                  <div class="row g-0 justify-content-center div_iniciativas">
+                    <div class="col-auto col-lg-auto">
+                      <a href="ait-social.html">
+                          <button type="button" class="btn boton_verde" style="background-color: var(--verde-claro) !important; box-shadow: 5px 5px 7px rgba(0, 0, 0, 0.6) !important;">Nuestras iniciativas</button>
+                      </a>
+                    </div>
+                  </div>
+
+              </div>
+            </div>
+
+        </div>
+      </div>
+
+
+
+      <div class="row g-0 seccion justify-content-center" id="trigger5">
+        <div class="col-10 col-lg-10 contenido_trigger5" >
+          <div class="row g-0 mb-5 justify-content-center"  style="text-align: center;">
+                <div class="col-lg-10">
+                    <h1 style="color: #ffffff;">Prepárate para destacar </h1>
+                </div>
+          </div>
+          <div class="row g-0 justify-content-center"> 
+              <div class="container_3d">
+                <div class="carousel_3d">
+                  <div class="item a">
+                    <a href="https://www.ait.mx/blog/www-ait-mx-blog-outsourcing-vs-inhouse-staffing-ti/" target="_blank" rel="noopener noreferrer" aria-label="blog">
+                      <img src="imagenes/index/blog/blog05.jpg" id="blog5" class="img-fluid" alt="">
+                    </a>
+                    
+                  </div>
+                  <div class="item b">
+                    <a href="https://www.ait.mx/blog/microservicios-vs-monolitos-cuando-migrar/" target="_blank" rel="noopener noreferrer" aria-label="blog">
+                      <img src="imagenes/index/blog/blog01.webp" id="blog1" class="img-fluid" alt="">
+                    </a>
+                    
+                  </div>
+                  <div class="item c">
+                    <a href="https://www.ait.mx/blog/ransomware-como-proteger-tu-empresa/" target="_blank" rel="noopener noreferrer" aria-label="blog">
+                      <img src="imagenes/index/blog/blog02.webp" id="blog2" class="img-fluid" alt="">
+                    </a>
+                    
+                  </div>
+                  <div class="item d">
+                    <a href="https://www.ait.mx/blog/regulacion-etica-inteligencia-artificial/" target="_blank" rel="noopener noreferrer" aria-label="blog">
+                      <img src="imagenes/index/blog/blog04.webp" id="blog4" class="img-fluid" alt="">
+                    </a>
+                  </div>
+                  <div class="item e">
+                    <a href="https://www.ait.mx/blog/roi-proyectos-tecnologicos/" target="_blank" rel="noopener noreferrer" aria-label="blog">
+                      <img src="imagenes/index/blog/blog06.webp" id="blog6" class="img-fluid" alt="">
+                    </a>
+                  </div>
+                  <div class="item f">
+                    <a href="https://www.ait.mx/blog/optimizacion-costos-proyectos-tecnologicos-staffing-especializado/" target="_blank" rel="noopener noreferrer" aria-label="blog">
+                      <img src="imagenes/index/blog/blog03.webp" id="blog3" class="img-fluid" alt="">
+                    </a>
+                  </div>
+                </div>
+              </div>
+              <div class="next">
+                <img src="imagenes/index/next.svg" alt="">
+              </div>
+              <div class="prev">
+                <img src="imagenes/index/next.svg" style="transform: rotate(180deg);" alt="">
+              </div>
+          </div>
+
+        </div>
+      </div>
+
+       <div class="row g-0 my-0  my-lg-5 seccion justify-content-center" id="trigger6">
+        <div class="col-lg-10 div_azul" style="position: relative;" >
+            <div class="row g-0 mt-4">
+              <div class="col-lg-7">
+                <div class="row g-0 my-3">
+                    <h2 style="color: #ffffff;">¿Listo para impulsar tu empresa con el mejor talento tecnológico?</h2>
+                </div>
+                  <p class="my-3"  style="font-size: 18px;">Contáctanos hoy y descubre como podemos ayudarte a alcanzar tus objetivos tecnológicos</p>
+                  <div class="row g-0  my-3 center_boton_movil">
+                        <div class="col-lg-auto">
+                          <a href="contacto.html#formulario">
+                            <button type="button" class="btn boton_verde" style="background-color: var(--verde-claro) !important;">Solicita una consulta sin costo</button>
+                          </a>
+                        </div>
+                  </div>
+              </div>
+              <!-- <div class="col-lg-1"></div> -->
+              <div class="col-lg-5 div_personas mt-5 " >
+              <div >
+                  <div class="row g-0 justify-content-center " style="position: relative;">
+                    <img src="imagenes/index/contactohome.webp" class="img_persona"    alt="">
+                      
+                </div>
+            </div>
+                    
+              
+                    
+              </div>
+            </div>
+              
+        </div>
+      </div>
+
+
+  
+
+    </div>   
+    <div class="container-fluid g-0" id="footer" style="position: absolute; z-index: 2;"></div>
+   
+    
+</body>
+  <script src="js/carousel3d.js"></script>
+ 
+
+<script type="module">
+    $("#navegador").load("nav.html");
+    $("#footer").load("footer.html");
+
+    // SWIPER
+     var swiper = new Swiper(".mySwiper_cuadrado", {
+      slidesPerView: 1,
+      spaceBetween: 30,
+        loop: true,
+      pagination: {
+        el: ".swiper-pagination",
+        clickable: true,
+      },
+       autoplay: {
+            delay: 4000,
+            disableOnInteraction: false,
+        },
+    });
+    
+
+    // SWIPER
+    // CAROUSEL CSS 3D
+    var carousel = $(".carousel_3d"),
+    currdeg  = 0;
+
+    $(".next").on("click", { d: "n" }, rotate);
+    $(".prev").on("click", { d: "p" }, rotate);
+
+    function rotate(e){
+      if(e.data.d=="n"){
+        currdeg = currdeg - 60;
+      }
+      if(e.data.d=="p"){
+        currdeg = currdeg + 60;
+      }
+      carousel.css({
+        "-webkit-transform": "rotateY("+currdeg+"deg)",
+        "-moz-transform": "rotateY("+currdeg+"deg)",
+        "-o-transform": "rotateY("+currdeg+"deg)",
+        "transform": "rotateY("+currdeg+"deg)"
+      });
+    }
+    // CAROUSEL CSS 3D
+    // TITULO FADE
+    window.onload = function() {
+        // Code to be executed after the page has loaded
+        // ANIMACION PARA QUE GIRE POR CADA SECCION 5
+       var controller_6 = new ScrollMagic.Controller();
+        var tween_6 = new TimelineMax();
+        tween_6.add(TweenMax.to('.titulos_banner', 5, { autoAlpha:1}));
+        // Crear la escena
+        var scene_6 = new ScrollMagic.Scene()
+        .setTween(tween_6)
+        .addTo(controller_6);
+      // ANIMACION PARA QUE GIRE POR CADA SECCION 4
+    };
+
+
+    // TITULO FADE
+
+
+
+
+
+
+
+
+
+
+    // Importar Three.js desde un CDN
+    // import * as THREE from 'https://unpkg.com/three@0.160.1/build/three.module.js';
+	  import * as THREE from "three";
+    import { OrbitControls } from "three/examples/jsm/controls/OrbitControls.js";
+    import { GLTFLoader } from "three/examples/jsm/loaders/GLTFLoader.js";
+    import { RGBELoader } from "three/examples/jsm/loaders/RGBELoader.js";
+
+    const scene = new THREE.Scene();
+    scene.background = new THREE.Color(0x000014); 
+    const camera = new THREE.PerspectiveCamera(75, window.innerWidth / window.innerHeight, 0.1, 1000);
+    const renderer = new THREE.WebGLRenderer({ antialias: true });
+   
+    renderer.setSize(window.innerWidth, window.innerHeight);
+    document.body.appendChild(renderer.domElement);
+    camera.position.set(2.2, 1.5, 4);
+    let previousScroll = 0;
+    // Luz ambiental
+    // const ambientLight = new THREE.AmbientLight(0xffffff, 1);
+    // scene.add(ambientLight);
+
+    // Luz direccional
+    const directionalLight = new THREE.DirectionalLight(0x88aaff, 1.5);
+    directionalLight.position.set(0, 10, 0); // Directamente encima
+    directionalLight.target.position.set(1, 1, 1); // Apunta al centro
+    scene.add(directionalLight);
+    scene.add(directionalLight.target); // Necesario para que el target funcione
+
+   
+    const textureLoader = new THREE.TextureLoader();
+    const textura = textureLoader.load('modelo/Piso 1_1.png');
+
+    const material = new THREE.MeshStandardMaterial({
+      color: 0x0055ff,
+      metalness: 0.5,
+      roughness: 0.2,
+      emissive: new THREE.Color(0x0033aa),
+      emissiveIntensity: 0.7
+    });
+   // Cargar modelo GLB
+   const loader = new GLTFLoader();
+    loader.load('modelo/chip3.gltf', (gltf) => {
+      const model = gltf.scene;
+      window.miModelo = model; 
+      
+
+
+      scene.add(model);
+      iniciarScrollMagic()
+    }, undefined, (error) => {
+      console.error('Error al cargar el modelo:', error);
+    });
+    // controles
+    const controls = new OrbitControls(camera, renderer.domElement);
+    controls.enableDamping = true;
+    controls.enableZoom = false;
+    // Animación
+    function animate() {
+      requestAnimationFrame(animate);
+     
+      renderer.render(scene, camera);
+      controls.update();
+    }
+
+    animate();
+
+    // Redimensionar
+    window.addEventListener('resize', () => {
+      camera.aspect = window.innerWidth / window.innerHeight;
+      camera.updateProjectionMatrix();
+      renderer.setSize(window.innerWidth, window.innerHeight);
+    });
+
+
+    // ANIMACION PARA QUE GIRE POR CADA SECCION 1
+    function iniciarScrollMagic() {
+        // variables
+        const rotacion = 60 * (Math.PI / 180); // ≈ 0.698 rad
+        var duracion= 350;
+        var inicio = -220;
+         var controller = new ScrollMagic.Controller();
+        // Crear la escena
+        const tween = new TimelineMax();
+          tween.add(
+            TweenMax.to(window.miModelo.rotation, 1, {
+              y: "+=" + rotacion, // rota 40 grados en Y
+              ease: Power1.easeInOut
+            })
+          );
+        var scene_1 = new ScrollMagic.Scene({
+          triggerElement: "#trigger1", // el elemento que dispara la escena
+          triggerHook: 0.5,
+          offset: inicio, // punto del viewport (0 = arriba, 1 = abajo)
+          duration: duracion// 0 si quieres que sea instantáneo
+        })
+        // .addIndicators({ 
+        //   name: "Escena 1", 
+        //   colorStart: "#00f", 
+        //   colorTrigger: "#0f0", 
+        //   colorEnd: "#f00"
+        // })
+        .setTween(tween)
+        // Opcional: para ver dónde se activa
+        // .addIndicators({ name: "Rotar modelo" }) 
+        .addTo(controller);
+
+      // ANIMACION PARA QUE GIRE POR CADA SECCION 2
+
+        var controller_2 = new ScrollMagic.Controller();
+        var tween_2 = new TimelineMax();
+              tween_2.add(
+                TweenMax.to(window.miModelo.rotation, 1, {
+                  y: "+=" + rotacion, // rota 40 grados en Y
+                  ease: Power1.easeInOut
+                })
+          );
+        // Crear la escena
+        var scene_2 = new ScrollMagic.Scene({
+          triggerElement: "#trigger2", // el elemento que dispara la escena
+          triggerHook: 0.5,
+          offset: inicio, // punto del viewport (0 = arriba, 1 = abajo)
+          duration: duracion// 0 si quieres que sea instantáneo
+        })
+        .setTween(tween_2)
+        .addTo(controller_2);
+      // ANIMACION PARA QUE GIRE POR CADA SECCION 2
+      // ANIMACION PARA QUE GIRE POR CADA SECCION 3
+        var controller_3 = new ScrollMagic.Controller();
+        var tween_3 = new TimelineMax();
+              tween_3.add(
+                TweenMax.to(window.miModelo.rotation, 1, {
+                  y: "+=" + rotacion, // rota 40 grados en Y
+                  ease: Power1.easeInOut
+                })
+          );
+        // Crear la escena
+        var scene_3 = new ScrollMagic.Scene({
+          triggerElement: "#trigger3", // el elemento que dispara la escena
+          triggerHook: 0.5,
+          offset: inicio, // punto del viewport (0 = arriba, 1 = abajo)
+          duration: duracion// 0 si quieres que sea instantáneo
+        })
+        .setTween(tween_3)
+        .addTo(controller_3);
+
+      // ANIMACION PARA QUE GIRE POR CADA SECCION 3
+      // ANIMACION PARA QUE GIRE POR CADA SECCION 4
+        var controller_4 = new ScrollMagic.Controller();
+        var tween_4 = new TimelineMax();
+              tween_4.add(
+                TweenMax.to(window.miModelo.rotation, 1, {
+                  y: "+=" + rotacion, // rota 40 grados en Y
+                  ease: Power1.easeInOut
+                })
+          );
+        // Crear la escena
+        var scene_4 = new ScrollMagic.Scene({
+          triggerElement: "#trigger4", // el elemento que dispara la escena
+          triggerHook: 0.5,
+          offset: inicio, // punto del viewport (0 = arriba, 1 = abajo)
+          duration: duracion// 0 si quieres que sea instantáneo
+        })
+        .setTween(tween_4)
+        .addTo(controller_4);
+
+
+      // ANIMACION PARA QUE GIRE POR CADA SECCION 4
+      // ANIMACION PARA QUE GIRE POR CADA SECCION 5
+       var controller_5 = new ScrollMagic.Controller();
+        var tween_5 = new TimelineMax();
+              tween_5.add(
+                TweenMax.to(window.miModelo.rotation, 1, {
+                  y: "+=" + rotacion, // rota 40 grados en Y
+                  ease: Power1.easeInOut
+                })
+          );
+        // Crear la escena
+        var scene_5 = new ScrollMagic.Scene({
+          triggerElement: "#trigger5", // el elemento que dispara la escena
+          triggerHook: 0.5,
+          offset: inicio, // punto del viewport (0 = arriba, 1 = abajo)
+          duration: duracion// 0 si quieres que sea instantáneo
+        })
+        .setTween(tween_5)
+        .addTo(controller_5);
+      // ANIMACION PARA QUE GIRE POR CADA SECCION 5
+      // ANIMACION PARA QUE GIRE POR CADA SECCION 6
+      var controller_6 = new ScrollMagic.Controller();
+        var tween_6 = new TimelineMax();
+              tween_6.add(
+                TweenMax.to(window.miModelo.rotation, 1, {
+                  y: "+=" + rotacion, // rota 40 grados en Y
+                  ease: Power1.easeInOut
+                })
+          );
+        // Crear la escena
+        var scene_5 = new ScrollMagic.Scene({
+          triggerElement: "#trigger6", // el elemento que dispara la escena
+          triggerHook: 0.5,
+          offset: inicio, // punto del viewport (0 = arriba, 1 = abajo)
+          duration: duracion// 0 si quieres que sea instantáneo
+        })
+        .setTween(tween_6)
+        .addTo(controller_6);
+      // ANIMACION PARA QUE GIRE POR CADA SECCION 6
+
+
+
+
+
+    }
+   
+    // ANIMACION PARA QUE GIRE POR CADA SECCION 1
+   
+    if (window.innerWidth <= 600) {
+      console.log("La pantalla es menor o igual a 600px");
+      document.querySelectorAll('.flip-card').forEach(card => {
+          card.addEventListener('click', () => {
+              card.classList.toggle('flipped');
+              });
+      });
+    }
+    window.addEventListener('resize', function() {
+      if (window.innerWidth <= 600) {
+        console.log("Pantalla <= 600px");
+      } else {
+        console.log("Pantalla > 600px");
+      }
+    });
+
+
+    if ($(window).width() <= 768) {
+        $('#blog1').attr('src', 'imagenes/index/carousel_movil/blog01.jpg');
+        $('#blog2').attr('src', 'imagenes/index/carousel_movil/blog02.jpg');
+        $('#blog3').attr('src', 'imagenes/index/carousel_movil/blog03.jpg');
+        $('#blog4').attr('src', 'imagenes/index/carousel_movil/blog04.jpg');
+        $('#blog5').attr('src', 'imagenes/index/carousel_movil/blog05.jpg');
+        $('#blog6').attr('src', 'imagenes/index/carousel_movil/blog06.jpg');
+
+    }
+
+    
+    
+
+  </script>
+</html>

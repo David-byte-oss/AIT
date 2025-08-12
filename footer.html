@@ -1,0 +1,300 @@
+<style>
+.footer{
+    padding: 4rem 0;
+    h6{
+        color:#ffffff;
+    }
+    a{
+        text-decoration: none;
+    }
+}
+
+.img_pie{
+    width: 25px;
+    aspect-ratio: 1/1;
+}
+.links{
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 12px;
+    margin-left: 5%;
+}
+.img_redes{
+    width: 30px;
+    aspect-ratio: 1/1;
+}
+.redes_movil{
+    display: none;
+}
+
+.modal-body{
+    p{
+        color: #000000;
+        font-size: 18px;
+        font-family: sans;
+    }
+}
+.modal-content{
+    z-index: 1000;
+}
+@media (width < 999px) {
+    .redes_escritorio{
+        display: none;
+    }
+    /* .p_movil{
+        border-bottom: 1px solid #ffffff;
+    } */
+    h6.p_movil{
+        margin-top: 10px;
+    }
+    .redes_movil{
+        display: block;
+        border-bottom: 1px solid #ffffff;
+
+        /* h6{
+            border-bottom: 1px solid #ffffff;
+        } */
+    }
+    .borde_blanco{
+        border-bottom: 1px solid #ffffff;
+        display: block;
+
+    }
+}
+</style>
+
+<div class="container g-0 px-3  footer">
+    
+    <div class="row g-0 justify-content-center">
+        <div class="col-lg-8 order-2 order-md-2 order-lg-1">
+            <div class="row g-0">
+                <div class="col-lg-4 redes_escritorio">
+                    <h6>Soluciones</h6>
+                    <div class="row g-0 mt-4">
+                        <div class="col-lg-auto">
+                            <img src="imagenes/pie/staffing.svg" class="img_pie" alt="">
+                        </div>
+                        <div class="col-lg-10">
+                            <a href="Staffing-ti.html" class="links">Staffing Tecnológico</a>
+                        </div>
+                    </div>
+                    <div class="row g-0 my-2">
+                        <div class="col-lg-auto">
+                            <img src="imagenes/pie/headhunting.svg" class="img_pie" alt="">
+                        </div>
+                        <div class="col-lg-10">
+                            <a href="headhunting-ti.html" class="links">Hedhunting TI</a>
+                        </div>
+                    </div>
+                    <div class="row g-0 my-2">
+                        <div class="col-lg-auto">
+                            <img src="imagenes/pie/gestion.svg" class="img_pie" alt="">
+                        </div>
+                        <div class="col-lg-10">
+                            <a href="gestion-tech.html" class="links">Gestión Tech</a>
+                        </div>
+                    </div>
+                    <div class="row g-0 mt-2">
+                        <div class="col-lg-auto">
+                            <img src="imagenes/pie/soluciones.svg" class="img_pie" alt="">
+                        </div>
+                        <div class="col-lg-10">
+                            <a href="soluciones-digitales.html" class="links">Soluciones Digitales</a>
+                        </div>
+                    </div>
+                    
+                </div>
+                <div class="col-lg-4 redes_movil">
+                    <a class="links" data-bs-toggle="collapse" href="#collapsesoluciones" role="button" aria-expanded="false" aria-controls="collapsesoluciones">
+                        <h6> Soluciones</h6>
+                    </a>
+                    <div class="collapse collpase_redes" id="collapsesoluciones">
+                        <div class="row g-0 mt-4">
+                            <div class="col-1 col-lg-auto">
+                                <img src="imagenes/pie/staffing.svg" class="img_pie" alt="">
+                            </div>
+                            <div class="col-10 col-lg-10">
+                                <a href="Staffing-ti.html" class="links">Staffing Tecnológico</a>
+                            </div>
+                        </div>
+                        <div class="row g-0 my-2">
+                            <div class="col-1 col-lg-auto">
+                                <img src="imagenes/pie/headhunting.svg" class="img_pie" alt="">
+                            </div>
+                            <div class="col-10 col-lg-10">
+                                <a href="headhunting-ti.html" class="links">Headhunting TI</a>
+                            </div>
+                        </div>
+                        <div class="row g-0 my-2">
+                            <div class="col-1 col-lg-auto">
+                                <img src="imagenes/pie/gestion.svg" class="img_pie" alt="">
+                            </div>
+                            <div class="col-10 col-lg-10">
+                                <a href="gestion-tech.html" class="links">Gestión Tech</a>
+                            </div>
+                        </div>
+                        <div class="row g-0 mt-2">
+                            <div class="col-1 col-lg-auto">
+                                <img src="imagenes/pie/soluciones.svg" class="img_pie" alt="">
+                            </div>
+                            <div class="col-10 col-lg-10">
+                                <a href="soluciones-digitales.html" class="links">Soluciones Digitales</a>
+                            </div>
+                        </div>
+                        
+                    </div>
+
+                </div>
+                <div class="col-lg-4 mt-3 mt-lg-0 ">
+                    <a href="carreras-ti.php" class="mb-3 borde_blanco" style="text-decoration: none;">
+                        <h6 class="p_movil">Carreras</h6>
+                    </a>
+                    <div class="row g-0 mt-1 mt-lg-4">
+                        <a class="mb-3 mb-lg-3 borde_blanco" href="ait-social.html">
+                            <h6 class="p_movil">AIT Social</h6>
+                        </a>
+                        <a class="mb-3 mb-lg-3 borde_blanco"  href="nosotros.html">
+                            <h6 class="p_movil">Nosotros</h6>
+                        </a>
+                        <a href="https://www.ait.mx/blog/" class="borde_blanco">
+                            <h6 class="p_movil">Blog</h6>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 redes_escritorio">
+                    <a href="contacto.html" style="text-decoration: none;">
+                        <h6>Contáctanos</h6>
+                    </a>
+                    <div class="row g-0 mt-4">
+                        <div class="row g-0 mb-2">
+                            <div class="col-lg-auto">
+                                <img src="imagenes/pie/whatsapp.svg" class="img_pie" alt="">
+                            </div>
+                            <div class="col-lg-10">
+                                <a href="https://api.whatsapp.com/send?phone=5564166043" class="links">55 6416 6043</a>
+                            </div>
+                        </div>
+                        <div class="row g-0 my-2">
+                            <div class="col-lg-auto">
+                                <img src="imagenes/pie/correo.svg" class="img_pie" alt="">
+                            </div>
+                            <div class="col-lg-10">
+                                <a href="mailto:contacto@ait.mx" class="links">contacto@ait.mx</a>
+                            </div>
+                        </div>
+                        <div class="row g-0 my-2">
+                            <div class="col-lg-auto">
+                                <img src="imagenes/pie/telefono.svg" class="img_pie" alt="">
+                            </div>
+                            <div class="col-lg-10">
+                                <a href="tel:+525555340450" class="links">55 5534 0450</a>
+                            </div>
+                        </div>
+                        
+                    </div>
+                    
+                </div>
+
+                <div class="col-lg-4 redes_movil">
+                    <a class="links" data-bs-toggle="collapse" href="#collapsecontacto" role="button" aria-expanded="false" aria-controls="collapsecontacto">
+                        <h6>Contáctanos</h6>
+                    </a>
+                    <div class="collapse collpase_redes" id="collapsecontacto">
+                        <div class="row g-0 mt-4">
+                            <div class="row g-0 mb-2">
+                                <div class="col-1 col-lg-auto">
+                                    <img src="imagenes/pie/whatsapp.svg" class="img_pie" alt="">
+                                </div>
+                                <div class="col-10 col-lg-10">
+                                    <a href="https://api.whatsapp.com/send?phone=5564166043" class="links">55 6416 6043</a>
+                                </div>
+                            </div>
+                            <div class="row g-0 my-2">
+                                <div class="col-1 col-lg-auto">
+                                    <img src="imagenes/pie/correo.svg" class="img_pie" alt="">
+                                </div>
+                                <div class="col-10 col-lg-10">
+                                    <a href="mailto:contacto@ait.mx" class="links">contacto@ait.mx</a>
+                                </div>
+                            </div>
+                            <div class="row g-0 my-2">
+                                <div class="col-1 col-lg-auto">
+                                    <img src="imagenes/pie/telefono.svg" class="img_pie" alt="">
+                                </div>
+                                <div class="col-10 col-lg-10">
+                                    <a href="tel:+525555340450" class="links">55 5534 0450</a>
+                                </div>
+                            </div>
+                    </div>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+        <div class="col-lg-4 order-1 order-md-1 order-lg-2">
+            <div class="row g-0 justify-content-center ">
+                <div class="col-md-10 col-lg-8">
+                    <div class="row g-0 mb-4" style="text-align: center;">
+                        <div class="col-2 col-md-3 col-lg-2">
+                            <a href="https://www.linkedin.com/company/aitmx" target="_blank" aria-label="redes">
+                                <img src="imagenes/pie/linkedin.svg" class="img_redes" alt="">
+                            </a>
+                        </div>
+                        <div class="col-2 col-md-3 col-lg-2">
+                            <a href="https://www.instagram.com/aitmexico" target="_blank" aria-label="redes">
+                                <img src="imagenes/pie/instagram.svg" class="img_redes" alt="">
+                            </a>
+                        </div>
+                        <div class="col-2 col-md-3 col-lg-2">
+                            <a href="https://x.com/aitmx" target="_blank" aria-label="redes">
+                                <img src="imagenes/pie/x.svg" class="img_redes" alt="">
+                            </a>
+                        </div>
+                        <div class="col-2 col-md-3 col-lg-2">
+                            <a href="https://www.facebook.com/aitmx/" target="_blank" aria-label="redes">
+                                <img src="imagenes/pie/facebook.svg" class="img_redes" alt="">
+                            </a>
+                        </div>
+                        <div class="col-2 col-md-3 col-lg-2">
+                            <a href="https://www.youtube.com/@AITMX" target="_blank" aria-label="redes">
+                                <img src="imagenes/pie/youtube.svg" class="img_redes" alt="">
+                            </a>
+                        </div>
+                        <div class="col-2 col-md-3 col-lg-2">
+                            <a href="https://t.me/TalentoTI" target="_blank" aria-label="redes">
+                                <img src="imagenes/pie/telegram.svg" class="img_redes" alt="">
+                            </a>
+                        </div>
+
+                    </div>
+                    <a href="TechPulse-AITecnologia.html" aria-label="redes">
+                        <button type="button" class="btn boton_verde" style="width: 100%;background-color: var(--verde-claro) !important;" >Recursos</button>
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+        
+
+        
+
+    </div>
+    <div class="row g-0 mt-5 justify-content-center">
+        <div class="col-lg-8" style="border-top: 0.5px solid #ffffff;">
+            <a href="https://maps.app.goo.gl/63dS2eScmiLEg28AA?g_st=atm" class="links" target="_blank">
+                <p>Av, Patriotismo 587, Noche Buena, C.P. 03720 Ciudad de México, CDMX</p>
+            </a>
+        </div>
+        <div class="col-lg-1"></div>
+        <div class="col-lg-3" style="border-top: 0.5px solid #ffffff; text-align: center;">
+            <a class="links" href="aviso-de-privacidad.html" target="_blank">
+                <p>Aviso de privacidad</p>
+            </a>
+        </div>
+    </div>
+</div>

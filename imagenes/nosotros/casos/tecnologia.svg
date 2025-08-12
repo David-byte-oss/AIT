@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_1" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500">
+  <defs>
+    <style>
+      .cls-1 {
+        stroke: #fff;
+        stroke-miterlimit: 10;
+        stroke-width: 12px;
+      }
+
+      .cls-1, .cls-2 {
+        fill: none;
+      }
+
+      .cls-2 {
+        stroke: #c4ed59;
+        stroke-width: 14px;
+      }
+    </style>
+  </defs>
+  <rect class="cls-1" x="104" y="117" width="293" height="293" rx="59.95" ry="59.95"/>
+  <rect class="cls-1" x="141" y="154" width="219" height="219" rx="36.07" ry="36.07"/>
+  <g>
+    <line class="cls-2" x1="343" y1="90" x2="343" y2="26.93"/>
+    <line class="cls-2" x1="157" y1="90" x2="157" y2="26.93"/>
+    <line class="cls-2" x1="203.5" y1="90" x2="203.5" y2="26.93"/>
+    <line class="cls-2" x1="250" y1="90" x2="250" y2="26.93"/>
+    <line class="cls-2" x1="296.5" y1="90" x2="296.5" y2="26.93"/>
+    <line class="cls-2" x1="343" y1="500" x2="343" y2="436.93"/>
+    <line class="cls-2" x1="157" y1="500" x2="157" y2="436.93"/>
+    <line class="cls-2" x1="203.5" y1="500" x2="203.5" y2="436.93"/>
+    <line class="cls-2" x1="250" y1="500" x2="250" y2="436.93"/>
+    <line class="cls-2" x1="296.5" y1="500" x2="296.5" y2="436.93"/>
+  </g>
+  <g>
+    <line class="cls-2" x1="423.46" y1="356.46" x2="486.54" y2="356.46"/>
+    <line class="cls-2" x1="423.46" y1="170.46" x2="486.54" y2="170.46"/>
+    <line class="cls-2" x1="423.46" y1="216.96" x2="486.54" y2="216.96"/>
+    <line class="cls-2" x1="423.46" y1="263.46" x2="486.54" y2="263.46"/>
+    <line class="cls-2" x1="423.46" y1="309.96" x2="486.54" y2="309.96"/>
+    <line class="cls-2" x1="13.46" y1="356.46" x2="76.54" y2="356.46"/>
+    <line class="cls-2" x1="13.46" y1="170.46" x2="76.54" y2="170.46"/>
+    <line class="cls-2" x1="13.46" y1="216.96" x2="76.54" y2="216.96"/>
+    <line class="cls-2" x1="13.46" y1="263.46" x2="76.54" y2="263.46"/>
+    <line class="cls-2" x1="13.46" y1="309.96" x2="76.54" y2="309.96"/>
+  </g>
+</svg>

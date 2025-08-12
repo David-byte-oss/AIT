@@ -1,0 +1,98 @@
+<style>
+#navbarNav{
+    justify-content: right;
+}
+.logo_nav{
+    width: 100px;
+    aspect-ratio: 1/1;
+    object-fit: contain;
+}
+.nav-item{
+    width: 120px;
+}
+.nav-link{
+    color: #ffffff;
+    text-align: center;
+    font-family: sans;
+    font-weight: bold;
+    font-size: 18px;
+}
+.contacto_nav{
+  background-color: var(--verde-claro);
+  border-radius: 40px;
+  color: #ffffff;
+}
+
+@media (width <= 999px) {
+  .navbar-toggler:focus{
+    box-shadow: none;
+  }
+  .logo_nav{
+    width:60px;
+    aspect-ratio: 1/1;
+  }
+  .navbar-toggler{
+    border: none;
+    margin-top: 5px;
+    .navbar-toggler-icon{
+      background-image: url('imagenes/nav/menu-movil.svg');
+      width: 40px;
+      aspect-ratio: 1/1;
+    }
+  }
+  .navbar-nav{
+      background-color: rgba(243, 243, 243, 0.9);
+      border-radius: 20px;
+      padding: 2px;
+      width: 50%;
+      float: right;
+      align-items: end;
+      .nav-link{
+        color: var(--azul-ait);
+        margin: 10% 0;
+      }
+  }
+  .contacto_nav{
+    margin-left: 5%;
+    background-color: unset;
+    a{
+      color:var(--azul-ait) !important;
+    }
+  }
+}
+@media (width <= 768px) {
+  
+}
+@media (width <= 600px) {
+
+}
+@media (width <= 500px) {
+    
+}
+</style>
+<nav class="navbar navbar-expand-lg ">
+  <div class="container">
+     <a class="navbar-brand" href="index.html">
+        <img src="imagenes/nav/Logo.svg" class="logo_nav"  alt="">
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav">
+        <li class="nav-item">
+          <a class="nav-link "  href="index.html">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">servicios</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">Soluciones</a>
+        </li>
+        <li class="nav-item contacto_nav" >
+          <a class="nav-link " style="color: #ffffff;" href="contacto.html" >Contacto</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>

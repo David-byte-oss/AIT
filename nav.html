@@ -1,0 +1,322 @@
+<style>
+.navbar{
+    background-image: url('imagenes/nav/nav_azul.svg');
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: top center;
+    height: 115px;
+    width: 100%;
+}
+.navbar-brand{
+    margin: 0 0 3% 2%;
+}
+#navbarNav{
+    justify-content: center;
+}
+.navbar-nav{
+    background-color: #ffffff;
+    border-radius: 40px;
+    padding: 2px;
+    margin-top: 2%;
+}
+.logo_nav{
+  width: 100%;
+   height: 60px;
+}
+.nav-item{
+    width: 120px;
+}
+.nav-link{
+    color: var(--azul-ait);
+    text-align: center;
+    font-weight: bold;
+}
+.contacto_nav{
+  background-color: var(--verde-ait);
+  border-radius: 40px;
+  color: #ffffff;
+}
+.submenu{
+  cursor: pointer;
+}
+.submenu::after {
+    /* content: url('imagenes/nav/atras.svg'); */
+    width: 5px;
+    height: 5px;
+
+}
+#submenu{
+  background-color: #fff;
+  position: absolute;
+  top: 125px;
+  width: auto;
+  border-radius: 15px;
+  left: 34%;
+  padding: 0 1%;
+  /* text-align: -webkit-right; */
+}
+#submenu li{
+  margin-top: 5px ;
+  border-radius: 5px;
+
+}
+#submenu {
+  a{
+    text-decoration: none;
+    color: var(--azul-ait);
+  }
+  li{
+    color: var(--azul-ait) !important;
+    padding: 0 7px;
+  }
+}
+#soluciones_movil{
+  display: none;
+}
+@media (hover: hover) {
+  #submenu li:hover{
+    cursor: pointer;
+    background-color: rgba(4, 43, 65, 0.2);
+  }
+  .nav-link:hover{
+    color: var(--verde-ait);
+  }
+}
+@media (width >= 1500px) {
+  .navbar{
+    background-image: url(imagenes/nav/nav_azul.svg);
+    background-repeat: no-repeat;
+    height: 171px;
+    width: 100%;
+    width: 100%;
+  }
+  #submenu{
+    top: 150px;
+    left: 39%;
+  }
+}
+
+
+@media (width <= 999px) {
+.logo_nav{
+  height: 60px;
+  aspect-ratio: 1/1;
+}
+.navbar-toggler{
+  border: none;
+  margin: 15px 0 0 21px;
+  padding: 0;
+  .navbar-toggler-icon{
+    background-image: url('imagenes/nav/menu-movil.svg');
+    width: 40px;
+    aspect-ratio: 1/1;
+  }
+}
+.navbar-toggler:focus{
+    box-shadow: none;
+}
+.navbar-nav{
+    background-color:rgba(243, 243, 243, 0.9);
+    border-radius: 20px;
+    padding: 2px;
+    width: 30%;
+    float: right;
+    align-items: end;
+    .nav-link{
+      color: var(--azul-ait);
+      margin: 10% ;
+      font-size: 18px;
+      text-align: right;
+    }
+}
+#soluciones_movil{
+  display: block;
+}
+#soluciones{
+  display: none;
+}
+#collapsemovil{
+  padding: 0 10%;
+  text-align: right;
+  a{
+    text-decoration: none;
+  }
+  ul li{
+    margin: 10% 0;
+    color: var(--azul-ait) !important;
+    font-size: 16px;
+  }
+}
+.contacto_nav{
+  margin-left: 5%;
+  background-color: unset;
+  a{
+    color:var(--azul-ait) !important;
+    font-weight: 900;
+  }
+}
+}
+@media (width <= 768px) {
+  
+}
+@media (width <= 600px) {
+      .navbar-nav{
+        width: 80%;
+        border-radius: 20px;
+      }
+      .navbar{
+        background-image: url('imagenes/nav/nav_azul_movil.svg');
+        padding: 0;
+        height: auto;
+      }
+      .navbar-brand{
+        margin: 0 0 3% 6%;
+      }
+      .logo_nav{
+        width: 55px;
+        aspect-ratio: 1/1;
+      }
+
+}
+</style>
+<nav class="navbar navbar-expand-lg ">
+  <div class="container-fluid px-1 mt-lg-5">
+    <a class="navbar-brand" href="index.html" aria-label="ir al index">
+        <img src="imagenes/nav/Logo.svg" class="logo_nav"  alt="">
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" 
+    aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav">
+        <li class="nav-item">
+          <a class="nav-link" href="index.html" id="home_page">Home</a>
+        </li>
+        <li class="nav-item"  id="soluciones">
+          <a class="nav-link submenu" data-bs-toggle="collapse" data-bs-target="#submenu">Soluciones</a>
+        </li>
+        <li class="nav-item" id="soluciones_movil">
+            <a class="nav-link" data-bs-toggle="collapse" href="#collapsemovil" role="button" aria-expanded="false" aria-controls="collapseExample" id="no_cerrar">
+              Soluciones
+            </a>
+        </li>
+        <div class="collapse" id="collapsemovil">
+          <ul class="list-unstyled">
+              <a href="Staffing-ti.html">
+                <li>Staffing Tecnológico </li>
+              </a>
+              <a href="headhunting-ti.html">
+                <li>Headhunting TI</li>
+              </a>
+                <a href="gestion-tech.html">
+                <li>Gestión Tech</li>
+              </a>
+              <a href="soluciones-digitales.html">
+                <li>Soluciones Digitales</li>
+              </a>
+              
+            </ul>
+        </div>
+        <li class="nav-item">
+          <a class="nav-link" href="carreras-ti.php" id="carreras_page">Carreras</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="nosotros.html" id="nosotros_page">Nosotros</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="ait-social.html" id="social_page">AIT Social</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="https://www.ait.mx/blog/">Blog</a>
+        </li>
+        <li class="nav-item contacto_nav">
+          <a class="nav-link" href="contacto.html" style="color: #ffffff;" id="contacto_page">Contacto</a>
+        </li>
+        
+      </ul>
+        <div id="submenu" class="collapse">
+            <ul class="list-unstyled">
+              <a href="Staffing-ti.html">
+                <li>Staffing Tecnológico </li>
+              </a>
+              <a href="headhunting-ti.html">
+                <li>Headhunting TI</li>
+              </a>
+                <a href="gestion-tech.html">
+                <li>Gestión Tech</li>
+              </a>
+              <a href="soluciones-digitales.html">
+                <li>Soluciones Digitales</li>
+              </a>
+              
+            </ul>
+        </div>
+    </div>
+  </div>
+</nav>
+<script>
+
+
+
+
+  $(document).click(function(event) {
+    var collapseElement = $("#submenu");
+
+    if (!collapseElement.is(event.target) && !collapseElement.has(event.target).length) {
+      console.log(" ocultar el collapse")
+        // Por ejemplo,
+        collapseElement.collapse('hide');
+    }
+   
+});
+window.addEventListener('wheel', function(event) {
+    var collapseElement = $("#submenu");
+    var collapseElement2 = $("#navbarNav");
+
+      if (collapseElement) {
+              if (event.deltaY > 0) {
+              // Scroll hacia abajo → rotar hacia adelante
+                      collapseElement.collapse('hide');
+                  console.log("deberia detextar el scroll down");              
+              } else if (event.deltaY < 0) {
+              // Scroll hacia arriba → rotar hacia atrás
+                      collapseElement.collapse('hide');
+                  console.log("deberia detextar el scroll up");              
+
+
+                
+              }
+      }
+      if (collapseElement2) {
+              if (event.deltaY > 0) {
+              // Scroll hacia abajo → rotar hacia adelante
+                      collapseElement2.collapse('hide');
+                  console.log("deberia detextar el scroll down");              
+              } else if (event.deltaY < 0) {
+              // Scroll hacia arriba → rotar hacia atrás
+                      collapseElement2.collapse('hide');
+                  console.log("deberia detextar el scroll up");              
+
+
+                
+              }
+      }
+    
+  });
+document.addEventListener("click", function (event) {
+  const navbarCollapse = document.getElementById("navbarNav");
+  const toggler = document.querySelector(".navbar-toggler");
+  const isExpanded = toggler && toggler.getAttribute("aria-expanded") === "true";
+  const exemptElement = document.getElementById("no_cerrar"); 
+  const clickInsideExempt = exemptElement && exemptElement.contains(event.target);
+  if (isExpanded && toggler && !toggler.contains(event.target) && !clickInsideExempt ) {
+    const collapseInstance = bootstrap.Collapse.getInstance(navbarCollapse);
+    if (collapseInstance) {
+      collapseInstance.hide();
+    }
+  }
+});
+
+ 
+</script> 
